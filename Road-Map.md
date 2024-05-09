@@ -1,7 +1,7 @@
 *******************************************************************
 Skills/Skilling Items for crafting and utility supplies
 *******************************************************************
-> 
+<br>
 
 *******************************************************************
 Change over so the text displays slot names rather then numbers
