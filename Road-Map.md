@@ -8,6 +8,7 @@ Skills/Skilling Items for crafting and utility supplies
 
 *******************************************************************
 Change over so the text displays slot names rather then numbers
+<br>
 New gear equipped in slot 0: Iron Sword
 <br>
 New gear equipped in slot 1: Iron Armor
