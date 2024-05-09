@@ -3,12 +3,16 @@ Skills/Skilling Items for crafting and utility supplies
 *******************************************************************
 
 
+
+
 *******************************************************************
 Change over so the text displays slot names rather then numbers
 New gear equipped in slot 0: Iron Sword
 New gear equipped in slot 1: Iron Armor
 New gear equipped in slot 2: Iron Shield
 *******************************************************************
+
+
 
 
 *******************************************************************
@@ -22,6 +26,8 @@ Armor:
 Shield:
 Look for a way to read the string and execute the correct function to equip gear
 *******************************************************************
+
+
 
 
 *******************************************************************
