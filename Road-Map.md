@@ -10,7 +10,8 @@ New gear equipped in slot 0: Iron Sword
 New gear equipped in slot 1: Iron Armor
 New gear equipped in slot 2: Iron Shield
 *******************************************************************
-
+<br>
+<br>
 
 *******************************************************************
 if else statement for loading or starting a new player on startup
@@ -23,7 +24,8 @@ Armor:
 Shield:
 Look for a way to read the string and execute the correct function to equip gear
 *******************************************************************
-
+<br>
+<br>
 
 *******************************************************************
 start work on krendor castle and forest outside castle
