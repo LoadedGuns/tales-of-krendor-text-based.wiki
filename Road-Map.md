@@ -1,4 +1,4 @@
-# Current Road Map of features to add or bugs found
+# Current Road Map Of Features To Add And Bugs Found
 
 *******************************************************************
 Skills/Skilling Items for crafting and utility supplies
