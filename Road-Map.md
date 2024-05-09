@@ -2,7 +2,7 @@
 Skills/Skilling Items for crafting and utility supplies
 *******************************************************************
 <br>
-
+<br>
 *******************************************************************
 Change over so the text displays slot names rather then numbers
 New gear equipped in slot 0: Iron Sword
